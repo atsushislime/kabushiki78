@@ -89,7 +89,13 @@ th,td{padding:16px 18px;border-bottom:1px solid #e7e2d4;text-align:left;vertical
 th{width:30%;color:var(--navy);letter-spacing:.15em;font-weight:400;background:var(--cream)}
 .contact{text-align:center;background:var(--cream);max-width:none}
 .contact .inner{max-width:800px;margin:auto}
-.contact .staff{margin:-14px 0 22px;font-size:20px;letter-spacing:.14em;color:var(--navy)}
+.contact-label{font-size:14px;letter-spacing:.1em;color:var(--gold-d)}
+.staff-card{max-width:560px;margin:52px auto 0;padding:32px 24px 34px;background:#fff;border:1px solid #e5ddcb;border-top:3px solid var(--gold)}
+.staff-card dl{display:flex;flex-wrap:wrap;justify-content:center;gap:24px 48px;margin-top:20px}
+.staff-card dt{font-size:13px;letter-spacing:.08em;color:#4b5563}
+.staff-card dd{font-size:17px}
+.staff-card dd .text-link{margin:-6px 0}
+.contact .staff{margin:8px 0 0;font-size:20px;letter-spacing:.14em;color:var(--navy)}
 .contact .staff span{margin-right:1em;font-size:14px;color:var(--gold-d)}
 .contact a.btn{display:inline-block;margin:10px 6px 0;padding:14px 34px;background:var(--navy);color:#fff;letter-spacing:.15em;font-size:14px;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:6px}
 footer{background:var(--navy);color:#bcd6ee;text-align:center;padding:36px 20px;font-size:12px;letter-spacing:.15em}
@@ -210,9 +216,17 @@ html:not(.js) .nav{height:auto;padding:10px 16px;flex-wrap:wrap}
 <div class="kicker en">Contact</div>
 <h2>お問い合わせ</h2>
 <p class="lead">歯科用AIシステム、医療用機器、エステ店舗、不動産に関するご相談は、お電話またはメールでお気軽にどうぞ。</p>
-<p class="staff"><span>担当</span>横井 敦</p>
+<div class="contact-label">会社の電話・メール</div>
 <a class="btn" href="tel:07083403446">070-8340-3446</a>
 <a class="btn" href="mailto:seveneight202078@gmail.com">メールで問い合わせる</a>
+<div class="staff-card">
+<div class="contact-label">担当者に直接つながる連絡先</div>
+<p class="staff"><span>担当</span>横井 敦</p>
+<dl>
+<div><dt>担当者直電話</dt><dd><a class="text-link" href="tel:09087319225">090-8731-9225</a></dd></div>
+<div><dt>メール</dt><dd><a class="text-link" href="mailto:atsushi77321@gmail.com">atsushi77321@gmail.com</a></dd></div>
+</dl>
+</div>
 </div></section>
 <footer>◆ 株式会社78　SEVEN EIGHT INC.</footer>
 <script>
