@@ -1,206 +1,116 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>株式会社78｜歯科向けAIシステムの開発</title>
-<meta name="description" content="株式会社78（代表 吉田将典・歯科医師）の公式ホームページ。名古屋のカナル歯科クリニックで、音声入力によるカルテ入力など歯科向けAIシステムを開発・運用しています。">
-<link rel="canonical" href="https://atsushislime.github.io/kabushiki78/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="株式会社78">
-<meta property="og:title" content="株式会社78｜歯科向けAIシステムの開発">
-<meta property="og:description" content="歯科の現場から生まれたAIシステムを、歯科の現場へ。名古屋のカナル歯科クリニックで開発・運用しています。">
-<meta property="og:url" content="https://atsushislime.github.io/kabushiki78/">
-<meta property="og:locale" content="ja_JP">
-<meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#12305A">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2312305A'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23fff'%3E78%3C/text%3E%3C/svg%3E">
+<title>株式会社78 | 医療用機器・エステ店舗運営・不動産</title>
+<meta name="description" content="株式会社78は、医療用機器の販売・賃貸・リース、エステ店舗「Le Train Bleu（ルトランブルー）」の運営、不動産の売買・賃貸・管理を行う名古屋の会社です。歯科向けAIシステムの開発も行っています。">
 <style>
-/* 色は3色だけ：濃紺・白・淡い水色 */
-:root{--navy:#12305A;--white:#fff;--pale:#DDEFF9;--line:rgba(18,48,90,.18)}
+:root{--navy:#0a1f44;--navy2:#122e63;--gold:#c9a45c;--cream:#f7f3ea;--ink:#22262e;--muted:#6b7280}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic Medium","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;color:var(--navy);background:var(--white);line-height:1.9;font-size:16px;font-weight:500;overflow-wrap:anywhere;word-break:auto-phrase;text-wrap:pretty}
-a{color:inherit;text-underline-offset:.3em}
-a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-.nb{display:inline-block}
-section{padding:104px 0;scroll-margin-top:64px}
-h1,h2,h3{line-height:1.5;font-weight:700}
-h2{font-size:clamp(25px,3.4vw,34px);margin-bottom:20px}
-h3{font-size:20px}
-.lead{max-width:38em}
-
-header{position:sticky;top:0;background:var(--white);border-bottom:1px solid var(--line);z-index:2}
-header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:20px}
-.logo{font-size:19px;font-weight:700;text-decoration:none;white-space:nowrap}
-nav{display:flex;gap:28px;font-size:14px}
-nav a{text-decoration:none;padding:8px 0;white-space:nowrap}
-nav a:hover{text-decoration:underline}
-
-.hero{background:var(--pale);padding:96px 0 104px}
-.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
-h1{font-size:clamp(29px,3.9vw,44px);line-height:1.45;margin-bottom:24px}
-.btn{display:inline-block;margin-top:32px;background:var(--navy);color:var(--white);text-decoration:none;font-weight:700;padding:13px 28px;border-radius:6px}
-.btn:hover{text-decoration:underline}
-svg{display:block;width:100%;height:auto;fill:none;stroke:var(--navy);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
-
-.biz{display:grid;grid-template-columns:260px 1fr;gap:12px 48px;padding:32px 0;border-top:1px solid var(--line)}
-.biz:first-of-type{margin-top:44px}
-.biz:last-child{border-bottom:1px solid var(--line)}
-
-.use{background:var(--pale)}
-.uses{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
-.uses li{list-style:none;background:var(--white);border-radius:12px;padding:32px 28px}
-.uses svg{width:56px;margin-bottom:20px}
-.uses h3{margin-bottom:8px}
-.uses p{font-size:15px}
-
-.demo .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.place{border:2px solid var(--navy);border-radius:12px;padding:36px}
-.place p{margin-top:6px}
-
-.company{background:var(--pale)}
-table{width:100%;border-collapse:collapse;margin-top:28px}
-th,td{text-align:left;vertical-align:top;padding:22px 0;border-top:1px solid var(--line)}
-tr:last-child>*{border-bottom:1px solid var(--line)}
-th{width:200px;font-weight:700}
-
-footer{background:var(--navy);color:var(--white);padding:48px 0;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px 40px;flex-wrap:wrap}
-footer strong{font-size:18px}
-footer .note{max-width:34em}
-
-@media(max-width:820px){
-  section{padding:72px 0}
-  .hero{padding:56px 0 64px}
-  .hero .wrap,.demo .wrap{grid-template-columns:1fr;gap:40px}
-  .hero svg{max-width:440px;margin:0 auto}
-  .uses{grid-template-columns:1fr;gap:16px}
-  .biz{grid-template-columns:1fr}
-}
-@media(max-width:600px){
-  nav a:not(.keep){display:none}
-  .place{padding:28px 22px}
-  th,td{display:block;width:100%}
-  th{padding:20px 0 0}
-  td{padding:2px 0 20px;border-top:0}
-  tr:last-child th{border-bottom:0}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;color:var(--ink);background:#fff;line-height:1.9}
+a{color:inherit;text-decoration:none}
+.en{font-family:Georgia,"Times New Roman",serif;letter-spacing:.35em;text-transform:uppercase}
+header{position:sticky;top:0;z-index:10;background:rgba(10,31,68,.96);color:#fff}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;gap:16px;flex-wrap:wrap}
+.logo{font-size:22px;letter-spacing:.2em}.logo small{display:block;font-size:9px;color:var(--gold)}
+nav{display:flex;gap:22px;font-size:13px;flex-wrap:wrap}nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 60%,#1d448c 100%);color:#fff;text-align:center;padding:110px 20px 100px}
+.hero .en{color:var(--gold);font-size:12px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(38px,7vw,72px);font-weight:400;letter-spacing:.12em;margin:18px 0 8px}
+.hero .sub{font-size:clamp(15px,2.4vw,20px);letter-spacing:.3em}
+.hero p{max-width:720px;margin:28px auto 0;font-size:15px;color:#dbe4f5}
+.rule{width:64px;height:1px;background:var(--gold);margin:34px auto 0}
+section{max-width:1000px;margin:auto;padding:84px 20px}
+.kicker{color:var(--gold);font-size:11px;text-align:center}
+h2{text-align:center;font-size:clamp(26px,4vw,36px);font-weight:400;letter-spacing:.18em;margin:10px 0 14px}
+.lead{text-align:center;color:var(--muted);max-width:760px;margin:0 auto 44px;font-size:15px}
+.strengths{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.strength{border:1px solid #e5ddcb;background:var(--cream);padding:30px 24px;text-align:center}
+.strength .en{color:var(--gold);font-size:10px}
+.strength h3{font-size:20px;font-weight:400;letter-spacing:.12em;margin:10px 0}
+.strength p{font-size:14px;color:#4b5563}
+.band{background:var(--navy);color:#fff;max-width:none}
+.band .inner{max-width:1000px;margin:auto}
+.band .lead{color:#c7d2e8}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{background:#fff;color:var(--ink);padding:36px 28px;border-top:3px solid var(--gold)}
+.card .en{color:var(--gold);font-size:10px}
+.card h3{font-size:21px;font-weight:400;letter-spacing:.1em;margin:10px 0 12px}
+.card p{font-size:14px;color:#4b5563}
+.card a{display:inline-block;margin-top:18px;font-size:13px;color:var(--navy2);border-bottom:1px solid var(--gold);padding-bottom:2px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:16px 18px;border-bottom:1px solid #e7e2d4;text-align:left;vertical-align:top}
+th{width:30%;color:var(--navy);letter-spacing:.15em;font-weight:400;background:var(--cream)}
+.contact{text-align:center;background:var(--cream);max-width:none}
+.contact .inner{max-width:800px;margin:auto}
+.contact a.btn{display:inline-block;margin:10px 6px 0;padding:14px 34px;background:var(--navy);color:#fff;letter-spacing:.15em;font-size:14px}
+footer{background:var(--navy);color:#aebdd8;text-align:center;padding:36px 20px;font-size:12px;letter-spacing:.15em}
+@media(max-width:640px){th,td{display:block;width:100%}th{border-bottom:none;padding-bottom:2px}td{padding-top:2px}nav{gap:14px}}
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a class="logo" href="#top">株式会社78</a>
-    <nav aria-label="メインメニュー">
-      <a href="#business">事業内容</a>
-      <a href="#use">現場での使い方</a>
-      <a href="#demo">デモについて</a>
-      <a class="keep" href="#company">会社概要</a>
-    </nav>
-  </div>
-</header>
-
-<main id="top">
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <h1><span class="nb">歯科の現場から</span><span class="nb">生まれたAIシステムを。</span></h1>
-      <p class="lead">株式会社78は、歯科医師が代表を務める会社です。名古屋のカナル歯科クリニックで、歯科の業務を効率化するAIシステムを開発・運用しています。</p>
-      <a class="btn" href="#business">事業内容を見る</a>
-    </div>
-    <!-- 眼鏡と音声波形の線画 -->
-    <svg viewBox="0 0 480 300" aria-hidden="true">
-      <g fill="#fff" stroke-width="5">
-        <path d="M50 92h150c12 0 18 8 17 20l-5 52c-3 32-24 50-56 50h-50c-32 0-53-18-57-50l-7-52c-1-12 4-20 8-20z"/>
-        <path d="M430 92H280c-12 0-18 8-17 20l5 52c3 32 24 50 56 50h50c32 0 53-18 57-50l7-52c1-12-4-20-8-20z"/>
-      </g>
-      <path stroke-width="5" d="M216 118c12-14 36-14 48 0M44 100 18 84M436 100l26-16"/>
-      <path stroke-width="5" d="M78 152v6M96 140v30M114 124v62M132 138v34M150 116v78M168 136v38M186 150v10"/>
-      <path stroke-width="5" d="M302 132h92M302 156h66M302 180h80"/>
-      <path d="M132 244v14c0 10 6 16 16 16h184c10 0 16-6 16-16v-14M340 252l8-9 8 9"/>
-    </svg>
-  </div>
+<header><div class="nav">
+<div class="logo">株式会社78<small class="en">Seven Eight Inc.</small></div>
+<nav><a href="#about">私たちについて</a><a href="#services">事業内容</a><a href="#salon">運営店舗</a><a href="#company">会社概要</a><a href="#contact">お問い合わせ</a></nav>
+</div></header>
+<div class="hero">
+<div class="en">We are providing</div>
+<h1>SEVEN EIGHT</h1>
+<div class="sub">美と医療、そして暮らしへ</div>
+<p>株式会社78は、医療用機器の販売・賃貸・リース、エステ店舗の運営、不動産の売買・賃貸・管理を行う名古屋の会社です。現場で本当に役立つものをお届けします。</p>
+<div class="rule"></div>
+</div>
+<section id="about">
+<div class="kicker en">About Us</div>
+<h2>私たちの強み</h2>
+<p class="lead">歯科クリニックの現場と、美容サロンの現場。どちらも「使う人・受ける人」のそばで事業を行ってきました。現場を知っているからこそ、機器もサービスも、結果につながる形でご提案できます。</p>
+<div class="strengths">
+<div class="strength"><div class="en">Medical</div><h3>医療の現場から</h3><p>代表は歯科医師。カナル歯科クリニックでAIシステムを開発し、診療の音声入力など業務効率化を進めています。</p></div>
+<div class="strength"><div class="en">Beauty</div><h3>美容の現場から</h3><p>伏見の脱毛・エステ「Le Train Bleu」を運営。24時間営業・伏見駅近で、通いやすさを大切にしています。</p></div>
+<div class="strength"><div class="en">Life</div><h3>暮らしのそばで</h3><p>不動産の売買・賃貸・管理も手がけ、住まいと事業の場所づくりをお手伝いします。</p></div>
+</div>
 </section>
-
-<section id="business">
-  <div class="wrap">
-    <h2>事業内容</h2>
-    <p class="lead">システムの開発を軸に、スマートグラスの活用と販売へ取り組みを広げていきます。</p>
-    <div class="biz">
-      <h3>歯科向けAIシステムの開発</h3>
-      <p>カルテ入力、スタッフ間の申し送り、在庫の管理など、歯科医院の日々の業務を効率化するシステムです。名古屋のカナル歯科クリニックで開発・運用しています。</p>
-    </div>
-    <div class="biz">
-      <h3>スマートグラスの活用</h3>
-      <p>MuseとMetaグラスを連携させたシステムを開発しています。眼鏡型の端末に話しかけて、音声で入力する使い方を歯科の現場に取り入れます。</p>
-    </div>
-    <div class="biz">
-      <h3>Ray-Ban Metaの販売<span class="nb">（予定）</span></h3>
-      <p>音声入力ができる眼鏡型端末、Ray-Ban Metaの販売を予定しています。販売は株式会社78が行う予定です。</p>
-    </div>
-  </div>
+<section class="band" id="services"><div class="inner">
+<div class="kicker en">Our Services</div>
+<h2>事業内容</h2>
+<p class="lead">3つの事業を柱に、医療・美容・暮らしの現場を支えています。</p>
+<div class="cards">
+<div class="card"><div class="en">Medical Devices</div><h3>医療用機器の販売・賃貸・リース</h3><p>医療用機器の販売、賃貸、リースを行っています。歯科向けAIシステムの開発や、MuseとMetaグラスを連携させた音声入力システムの開発も進めており、Ray-Ban Metaの販売も予定しています。デモはカナル歯科クリニックでご体験いただけます。</p><a href="https://canal-dc.com" target="_blank" rel="noopener">カナル歯科クリニック →</a></div>
+<div class="card"><div class="en">Beauty Salon</div><h3>エステ店舗の運営</h3><p>伏見の脱毛・エステサロン「Le Train Bleu（ルトランブルー）」を運営しています。最新のLED脱毛機による施術、完全都度払い制のプライベート空間、24時間営業でお客様の通いやすさを重視しています。</p><a href="https://www.le-train-bleu.net/" target="_blank" rel="noopener">Le Train Bleu 公式サイト →</a></div>
+<div class="card"><div class="en">Real Estate</div><h3>不動産の売買・賃貸・管理</h3><p>不動産の売買、賃貸、管理を行っています。住まいから事業用の場所まで、ご相談ください。</p></div>
+</div>
+</div></section>
+<section id="salon">
+<div class="kicker en">Our Salon</div>
+<h2>Le Train Bleu</h2>
+<p class="lead">当社が運営する、伏見の脱毛・エステサロンです。サロン名の由来は、南フランスを走っていた夜行列車「青列車」。「寝ている間にゴールに辿り着く」という思いを込めています。メンズ脱毛・レディース脱毛・もみほぐし整体・フェイシャルをご用意しています。</p>
+<p style="text-align:center"><a href="https://www.le-train-bleu.net/" target="_blank" rel="noopener" style="border-bottom:1px solid var(--gold);color:var(--navy2)">https://www.le-train-bleu.net/ →</a></p>
 </section>
-
-<section class="use" id="use">
-  <div class="wrap">
-    <h2>現場での使い方</h2>
-    <p class="lead">診療や準備の合間に発生する入力・連絡・確認の作業が対象です。</p>
-    <ul class="uses">
-      <li>
-        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="20" y="5" width="16" height="28" rx="8"/><path d="M12 26c0 10 7 16 16 16s16-6 16-16M28 42v9M20 51h16"/></svg>
-        <h3>音声でカルテ入力</h3>
-        <p>診療中に話した内容を音声で入力し、カルテの記入に使います。</p>
-      </li>
-      <li>
-        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M5 8h32v22H19l-8 7v-7H5zM43 19h8v22h-6v7l-8-7H24v-5"/></svg>
-        <h3>スタッフ間の連携</h3>
-        <p>スタッフどうしの会話や申し送りに使います。</p>
-      </li>
-      <li>
-        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 5 49 16v24L28 51 7 40V16zM7 16l21 11 21-11M28 27v24"/></svg>
-        <h3>在庫の発注・チェック</h3>
-        <p>診療で使う物品の在庫の確認と発注に使います。</p>
-      </li>
-    </ul>
-  </div>
+<section id="company">
+<div class="kicker en">Company</div>
+<h2>会社概要</h2>
+<table>
+<tr><th>会社名</th><td>株式会社78</td></tr>
+<tr><th>代表者</th><td>代表取締役 吉田将典</td></tr>
+<tr><th>所在地</th><td>〒460-0008<br>愛知県名古屋市中区栄1-6-15 グランドメゾン御園座タワー1503号</td></tr>
+<tr><th>法人番号</th><td>1180001142013</td></tr>
+<tr><th>設立</th><td>2020年7月8日</td></tr>
+<tr><th>資本金</th><td>100万円</td></tr>
+<tr><th>電話</th><td><a href="tel:07083403446">070-8340-3446</a></td></tr>
+<tr><th>メール</th><td><a href="mailto:seveneight202078@gmail.com">seveneight202078@gmail.com</a></td></tr>
+<tr><th>事業内容</th><td>医療用機器の販売・賃貸・リース／不動産の売買・賃貸・管理／エステ店舗の運営ほか</td></tr>
+<tr><th>運営店舗</th><td>Le Train Bleu（ルトランブルー）伏見：脱毛・エステ<br><a href="https://www.le-train-bleu.net/" target="_blank" rel="noopener">https://www.le-train-bleu.net/</a></td></tr>
+<tr><th>デモ拠点</th><td>カナル歯科クリニック（愛知県名古屋市中川区外新町4-27）<br><a href="https://canal-dc.com" target="_blank" rel="noopener">https://canal-dc.com</a></td></tr>
+</table>
 </section>
-
-<section class="demo" id="demo">
-  <div class="wrap">
-    <div>
-      <h2>デモについて</h2>
-      <p class="lead">実際にシステムを開発・運用しているカナル歯科クリニックで、デモを体験いただける形を予定しています。</p>
-    </div>
-    <div class="place">
-      <h3>カナル歯科クリニック</h3>
-      <p>院長 吉田夏子</p>
-      <p>愛知県名古屋市中川区<span class="nb">外新町4-27</span></p>
-      <a class="btn" href="https://canal-dc.com" target="_blank" rel="noopener">公式サイトを開く</a>
-    </div>
-  </div>
-</section>
-
-<section class="company" id="company">
-  <div class="wrap">
-    <h2>会社概要</h2>
-    <table>
-      <tr><th scope="row">会社名</th><td>株式会社78</td></tr>
-      <tr><th scope="row">代表者</th><td>吉田将典（歯科医師）</td></tr>
-      <tr><th scope="row">事業内容</th><td>歯科向けAIシステムの開発<br>Ray-Ban Metaの販売（予定）</td></tr>
-      <tr><th scope="row">デモ拠点</th><td><a href="https://canal-dc.com" target="_blank" rel="noopener">カナル歯科クリニック</a>（予定）<br>愛知県名古屋市中川区<span class="nb">外新町4-27</span></td></tr>
-    </table>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div><strong>株式会社78</strong><br>© 2026 株式会社78</div>
-    <p class="note">記載の製品名・サービス名は、各社の商標または登録商標です。</p>
-  </div>
-</footer>
+<section class="contact" id="contact"><div class="inner">
+<div class="kicker en">Contact</div>
+<h2>お問い合わせ</h2>
+<p class="lead">医療用機器、エステ店舗、不動産に関するご相談は、お電話またはメールでお気軽にどうぞ。</p>
+<a class="btn" href="tel:07083403446">070-8340-3446</a>
+<a class="btn" href="mailto:seveneight202078@gmail.com">メールで問い合わせる</a>
+</div></section>
+<footer>◆ 株式会社78　SEVEN EIGHT INC.</footer>
 </body>
 </html>
