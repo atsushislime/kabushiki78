@@ -64,6 +64,8 @@ h2{text-align:center;font-size:clamp(26px,4vw,36px);font-weight:400;letter-spaci
 .hero p,.lead,.strength p{width:fit-content;text-align:left;text-wrap:balance}
 .strength p{margin-left:auto;margin-right:auto}
 .lead.copy{text-align:center}
+/* 導入先・運営店舗の説明文：事業内容の説明文と同じ14px。スマホの文字自動拡大も止める */
+#clinic .lead,#salon .lead{font-size:14px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .strengths{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .strength{border:1px solid #e5ddcb;background:var(--cream);padding:30px 24px;text-align:center}
 .strength .en{color:var(--gold-d);font-size:10px}
