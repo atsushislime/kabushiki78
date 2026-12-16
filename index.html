@@ -14,7 +14,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <script>document.documentElement.classList.add("js")</script>
 <style>
-:root{--navy:#003b6c;--navy2:#002f57;--gold:#c9a45c;--cream:#f7f3ea;--ink:#22262e;--muted:#6b7280}
+:root{--navy:#003b6c;--navy2:#002f57;--gold:#c9a45c;--gold-d:#80611d;--cream:#f7f3ea;--ink:#22262e;--muted:#6b7280}
 html{scroll-padding-top:24px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;color:var(--ink);background:#fff;line-height:1.9}
@@ -23,7 +23,7 @@ a{color:inherit;text-decoration:none}
 header{position:sticky;top:0;z-index:10;background:rgba(0,59,108,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff}
 .nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;gap:16px;flex-wrap:wrap}
 .logo{font-size:22px;letter-spacing:.2em}.logo small{display:block;font-size:9px;color:var(--gold)}
-nav{display:flex;gap:22px;font-size:13px;flex-wrap:wrap}nav a:hover{color:var(--gold)}
+nav{display:flex;gap:22px;font-size:13px;flex-wrap:wrap}nav a{padding:10px 0;margin:-10px 0}nav a:hover{color:var(--gold)}
 .menu-btn{display:none}
 a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .hero{background:linear-gradient(160deg,var(--navy2) 0%,var(--navy) 60%,#084c89 100%);color:#fff;text-align:center;padding:48px 20px 72px}
@@ -44,7 +44,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .rep-sec{background:var(--cream);max-width:none}
 .rep-sec .inner{max-width:1000px;margin:auto}
 .rep-card{background:#fff;border:1px solid #e5ddcb;border-top:3px solid var(--gold);padding:44px 40px;text-align:center}
-.rep-card .role{color:var(--gold);font-size:12px;letter-spacing:.3em}
+.rep-card .role{color:var(--gold-d);font-size:12px;letter-spacing:.3em}
 .rep-card .name{font-size:clamp(30px,5vw,42px);letter-spacing:.22em;margin:8px 0 2px;color:var(--navy)}
 .rep-card .title{font-size:15px;color:var(--muted);letter-spacing:.12em;margin-bottom:24px}
 .rep-card p{max-width:760px;margin:0 auto 16px;font-size:15px;color:#374151;text-align:left}
@@ -52,9 +52,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .rep-point{border-left:3px solid var(--gold);background:var(--cream);padding:16px 18px}
 .rep-point h3{font-size:16px;font-weight:400;letter-spacing:.08em;color:var(--navy);margin-bottom:4px}
 .rep-point p{font-size:13px;margin:0}
-.rep-card a{display:inline-block;margin-top:26px;font-size:13px;color:var(--navy2);border-bottom:1px solid var(--gold);padding-bottom:2px}
+.rep-card a{margin-top:16px;font-size:13px}
 section{max-width:1000px;margin:auto;padding:84px 20px}
-.kicker{color:var(--gold);font-size:11px;text-align:center}
+.kicker{color:var(--gold-d);font-size:11px;text-align:center}
+h3{word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
 h2{text-align:center;font-size:clamp(26px,4vw,36px);font-weight:400;letter-spacing:.18em;margin:10px 0 14px}
 .lead{text-align:center;color:var(--muted);max-width:760px;margin:0 auto 44px;font-size:15px}
 .hero p,.lead,.strength p{width:fit-content;text-align:left;text-wrap:balance}
@@ -62,24 +63,30 @@ h2{text-align:center;font-size:clamp(26px,4vw,36px);font-weight:400;letter-spaci
 .lead.copy{text-align:center}
 .strengths{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .strength{border:1px solid #e5ddcb;background:var(--cream);padding:30px 24px;text-align:center}
-.strength .en{color:var(--gold);font-size:10px}
+.strength .en{color:var(--gold-d);font-size:10px}
 .strength h3{font-size:20px;font-weight:400;letter-spacing:.12em;margin:10px 0}
 .strength p{font-size:14px;color:#4b5563}
 .band{background:var(--navy);color:#fff;max-width:none}
+.band .kicker,.strength.featured .en{color:var(--gold)}
 .band .inner{max-width:1000px;margin:auto}
 .band .lead{color:#d0e2f2}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
 .card{background:#fff;color:var(--ink);padding:36px 28px;border-top:3px solid var(--gold)}
-.card .en{color:var(--gold);font-size:10px}
+.card .en{color:var(--gold-d);font-size:10px}
 .card h3{font-size:21px;font-weight:400;letter-spacing:.1em;margin:10px 0 12px}
 .card p{font-size:14px;color:#4b5563}
-.card a{display:inline-block;margin-top:18px;font-size:13px;color:var(--navy2);border-bottom:1px solid var(--gold);padding-bottom:2px}
+.card p+p{margin-top:10px}
+.card .use{border-left:3px solid var(--gold);background:var(--cream);color:var(--ink);padding:12px 14px;margin-bottom:14px}
+.card a{margin-top:8px;font-size:13px}
+/* 文字リンク：見た目の行の高さは変えず、押せる範囲だけ上下に広げて44px以上にする */
+.rep-card a,.card a,.text-link,td a{display:inline-block;padding:10px 0;color:var(--navy2);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:6px}
+.text-link,td a{margin:-10px 0}
 table{width:100%;border-collapse:collapse;font-size:15px}
 th,td{padding:16px 18px;border-bottom:1px solid #e7e2d4;text-align:left;vertical-align:top}
 th{width:30%;color:var(--navy);letter-spacing:.15em;font-weight:400;background:var(--cream)}
 .contact{text-align:center;background:var(--cream);max-width:none}
 .contact .inner{max-width:800px;margin:auto}
-.contact a.btn{display:inline-block;margin:10px 6px 0;padding:14px 34px;background:var(--navy);color:#fff;letter-spacing:.15em;font-size:14px}
+.contact a.btn{display:inline-block;margin:10px 6px 0;padding:14px 34px;background:var(--navy);color:#fff;letter-spacing:.15em;font-size:14px;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:6px}
 footer{background:var(--navy);color:#bcd6ee;text-align:center;padding:36px 20px;font-size:12px;letter-spacing:.15em}
 @media(min-width:641px) and (max-width:767px){html{scroll-padding-top:60px}}
 @media(max-width:640px){th,td{display:block;width:100%}th{border-bottom:none;padding-bottom:2px}td{padding-top:2px}
@@ -88,7 +95,7 @@ footer{background:var(--navy);color:#bcd6ee;text-align:center;padding:36px 20px;
 .js .menu-btn{display:block;min-width:88px;height:44px;padding:0 14px;background:transparent;color:#fff;border:1px solid rgba(201,164,92,.8);border-radius:4px;font:inherit;font-size:15px;line-height:1;letter-spacing:.08em;cursor:pointer}
 .js nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;flex-wrap:nowrap;gap:0;background:var(--navy);box-shadow:0 14px 24px rgba(0,0,0,.28);max-height:calc(100vh - 60px);overflow-y:auto}
 .js nav.open{display:flex}
-.js nav a{display:flex;align-items:center;flex:none;height:48px;padding:0 20px;font-size:16px;letter-spacing:.06em;border-top:1px solid rgba(255,255,255,.14)}
+.js nav a{display:flex;align-items:center;flex:none;height:48px;margin:0;padding:0 20px;font-size:16px;letter-spacing:.06em;border-top:1px solid rgba(255,255,255,.14)}
 html:not(.js) .nav{height:auto;padding:10px 16px;flex-wrap:wrap}
 .hero{padding:28px 16px 56px}
 .hero-logo{padding:8px 12px;margin-bottom:10px}
@@ -124,7 +131,7 @@ html:not(.js) .nav{height:auto;padding:10px 16px;flex-wrap:wrap}
 <h2>私たちの強み</h2>
 <p class="lead">当社の強みは、代表自身が歯科医師として診療の現場に立ち、そこで使うシステムを自ら開発していることです。歯科クリニックと美容サロン、どちらの現場でも「使う人・受ける人」のそばで事業を行ってきました。現場を知っているからこそ、機器もサービスも、結果につながる形でご提案できます。</p>
 <div class="strengths">
-<div class="strength featured"><div class="en">Medical</div><h3>代表は、現場の歯科医師</h3><p>代表取締役・吉田将典はカナル歯科クリニックの歯科医師です。日々の診療で感じる課題をもとに、音声入力など歯科向けAIシステムを現場で開発・検証しています。</p></div>
+<div class="strength featured"><div class="en">Medical</div><h3>代表は、<wbr>現場の歯科医師</h3><p>代表取締役・吉田将典はカナル歯科クリニックの歯科医師です。日々の診療で感じる課題をもとに、音声入力など歯科向けAIシステムを現場で開発・検証しています。</p></div>
 <div class="strength"><div class="en">Beauty</div><h3>美容の現場から</h3><p>伏見の脱毛・エステ「Le Train Bleu」を運営。24時間営業・伏見駅近で、通いやすさを大切にしています。</p></div>
 <div class="strength"><div class="en">Life</div><h3>暮らしのそばで</h3><p>不動産の売買・賃貸・管理も手がけ、住まいと事業の場所づくりをお手伝いします。</p></div>
 </div>
@@ -141,7 +148,7 @@ html:not(.js) .nav{height:auto;padding:10px 16px;flex-wrap:wrap}
 <p>開発した仕組みは、まずカナル歯科クリニックの診療現場で使い、スタッフの声を聞きながら改善を重ねています。だからこそ、医療用機器のご提案や導入のご支援も、売る側の理屈ではなく、使う側の実務に即した形で行えます。デモはカナル歯科クリニックで、実際の現場の流れの中でご覧いただけます。</p>
 <div class="rep-points">
 <div class="rep-point"><h3>診療の現場から</h3><p>歯科医師として日々診療に立ち、現場の課題を自分のこととして捉えています。</p></div>
-<div class="rep-point"><h3>カナル歯科クリニックで開発・検証</h3><p>AIシステムはカナル歯科クリニックで実際に使い、スタッフの声で改善してからご提案します。</p></div>
+<div class="rep-point"><h3>カナル歯科クリニックで<wbr>開発・検証</h3><p>AIシステムはカナル歯科クリニックで実際に使い、スタッフの声で改善してからご提案します。</p></div>
 <div class="rep-point"><h3>導入まで実務目線で</h3><p>機器の選定から使い方の定着まで、使う側の立場でご支援します。</p></div>
 </div>
 <a href="https://canal-dc.com/staff.html" target="_blank" rel="noopener">カナル歯科クリニックの歯科医師紹介を見る →</a>
@@ -152,16 +159,16 @@ html:not(.js) .nav{height:auto;padding:10px 16px;flex-wrap:wrap}
 <h2>事業内容</h2>
 <p class="lead">歯科用AIシステムの開発を中心に、3つの事業で医療・美容・暮らしの現場を支えています。</p>
 <div class="cards">
-<div class="card"><div class="en">Dental AI / Medical Devices</div><h3>歯科用AIシステムの開発・医療用機器</h3><p>歯科の診療現場で使うAIシステムを開発しています。現在は、スマートグラスと連携した音声入力システムの開発を進めています。代表自身も診療中にMetaグラスを使い、Museと音声で話して、診療内容をカルテに入力しています。あわせて、医療用機器の販売・賃貸・リースも行っています。デモはカナル歯科クリニックでご体験いただけます。</p><a href="https://canal-dc.com" target="_blank" rel="noopener">カナル歯科クリニック →</a></div>
+<div class="card"><div class="en">Dental AI / Medical Devices</div><h3>歯科用AIシステムの<wbr>開発・<wbr>医療用機器</h3><p class="use">代表・吉田将典は、実際の診療中にMetaグラス（スマートグラス）を使っています。AI「Muse」と音声で話して、診療内容をカルテに入力しています。</p><p>歯科の診療現場で使うAIシステムを開発しています。現在は、スマートグラスと連携した音声入力システムの開発を進めています。</p><p>あわせて、医療用機器の販売・賃貸・リースも行っています。デモはカナル歯科クリニックでご体験いただけます。</p><a href="https://canal-dc.com" target="_blank" rel="noopener">カナル歯科クリニック →</a></div>
 <div class="card"><div class="en">Beauty Salon</div><h3>エステ店舗の運営</h3><p>伏見の脱毛・エステサロン「Le Train Bleu（ルトランブルー）」を運営しています。最新のLED脱毛機による施術、完全都度払い制のプライベート空間、24時間営業でお客様の通いやすさを重視しています。</p><a href="https://www.le-train-bleu.net/" target="_blank" rel="noopener">Le Train Bleu 公式サイト →</a></div>
-<div class="card"><div class="en">Real Estate</div><h3>不動産の売買・賃貸・管理</h3><p>不動産の売買、賃貸、管理を行っています。住まいから事業用の場所まで、ご相談ください。</p></div>
+<div class="card"><div class="en">Real Estate</div><h3>不動産の売買・<wbr>賃貸・管理</h3><p>不動産の売買、賃貸、管理を行っています。住まいから事業用の場所まで、ご相談ください。</p></div>
 </div>
 </div></section>
 <section id="salon">
 <div class="kicker en">Our Salon</div>
 <h2>Le Train Bleu</h2>
 <p class="lead">当社が運営する、伏見の脱毛・エステサロンです。サロン名の由来は、南フランスを走っていた夜行列車「青列車」。「寝ている間にゴールに辿り着く」という思いを込めています。メンズ脱毛・レディース脱毛・もみほぐし整体・フェイシャルをご用意しています。</p>
-<p style="text-align:center"><a href="https://www.le-train-bleu.net/" target="_blank" rel="noopener" style="border-bottom:1px solid var(--gold);color:var(--navy2)">https://www.le-train-bleu.net/ →</a></p>
+<p style="text-align:center"><a href="https://www.le-train-bleu.net/" target="_blank" rel="noopener" class="text-link">https://www.le-train-bleu.net/ →</a></p>
 </section>
 <section id="company">
 <div class="kicker en">Company</div>
